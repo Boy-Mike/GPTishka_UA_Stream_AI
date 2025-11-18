@@ -1,0 +1,25 @@
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
+combine_as_imports = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+respect-gitignore = true
+extend-exclude = [
+  "venv", ".venv", "build", "dist", "__pycache__", "node_modules",
+  "logs", "backup_*", "elevenlabs", "resources", "assets",
+]
+select = ["E","F","I","UP","B"]  # базовий набір (pep8, помилки, import-sort, тощо)
+ignore = [
+  "E203",  # сумісність із black
+  "E501",  # ліміти рядка контролює black
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["GPTishka_UA_Stream_AI"]

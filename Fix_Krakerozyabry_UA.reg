@@ -1,0 +1,11 @@
+Windows Registry Editor Version 5.00
+
+; Увімкнути українську локаль для не-Unicode програм
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Nls\Language]
+"Default"="0422"
+"InstallLanguage"="0422"
+
+; Увімкнути підтримку UTF-8 (Beta: Use Unicode UTF-8 for worldwide language support)
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Nls\CodePage]
+"ACP"="65001"
+"OEMCP"="65001"

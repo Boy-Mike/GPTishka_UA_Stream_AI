@@ -1,0 +1,22 @@
+brain:
+  autonomous_speech: true      # бот інколи говорить сам
+  min_interval_sec: 90         # кулдаун між само-репліками
+  max_per_hour: 10             # не більше N/год
+  topics_blacklist: ["політика", "особисті дані", "образи"]
+  trigger_keywords: ["привіт", "донат", "підписався", "GG", "boss"]
+
+memory:
+  enabled: true
+  top_k: 4                     # скільки спогадів підмішувати
+  write_every_msg: true        # писати короткі спогади з кожного меседжу
+  daily_summary_hour: 23       # годинний підсумок (можна реалізувати пізніше)
+
+tts:
+  preset: "Live"               # Live / Trailer / Cozy
+audio:
+  output_name: "CABLE Input (VB-Audio Virtual Cable)"   # або залишити пустим і йти в Desktop Audio
+audio:
+  output_name: "Głośniki (Realtek(R) Audio)"
+audio:
+  output_name: "Głośniki (Realtek(R) Audio)"
+  volume: 0.8                  # гучність від 0.0 до 1.0

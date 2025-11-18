@@ -1,0 +1,9 @@
+python-dotenv==1.0.1
+twitchio==2.9.1
+openai>=1.40.0
+requests>=2.32.3
+playsound==1.2.2
+sqlite-utils==3.37
+PyYAML==6.0.2
+langdetect==1.0.9
+psutil>=5.9

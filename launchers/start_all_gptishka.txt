@@ -1,0 +1,25 @@
+@echo off
+title GPTishka_UA Stream AI - Launcher
+chcp 65001 >nul
+color 0A
+
+echo ============================================================
+echo 🔥 Запускаємо GPTішка_UA: Twitch + YouTube одночасно 🔥
+echo ============================================================
+
+REM --- Активуємо середовище ---
+cd /d "%~dp0"
+call .venv\Scripts\activate.bat
+
+REM --- Запуск Twitch-бота ---
+echo 🟣 Запускаємо Twitch-бота...
+start cmd /k "python main.py"
+
+REM --- Запуск YouTube-бота ---
+echo 🔴 Запускаємо YouTube-бота...
+start cmd /k "python youtube_main.py"
+
+echo ============================================================
+echo ✅ Усі боти GPTішка_UA запущені!
+echo ============================================================
+pause
